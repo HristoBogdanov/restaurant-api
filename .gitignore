@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+Include/
+Lib/
+Scripts/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+*.out
+*.err
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+
+# IDE-specific files
+.idea/
+.vscode/
+*.swp
+
+# Python-specific files
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Alembic migration cache
+alembic/versions/__pycache__/
+
+# Ignore compiled files in DTOs, routers, and services
+DTOs/__pycache__/
+routers/__pycache__/
+services/__pycache__/
